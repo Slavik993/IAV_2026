@@ -1,0 +1,11 @@
+ultralytics>=8.0.200
+opencv-python>=4.8.0
+numpy>=1.24.0
+streamlit>=1.28.0
+pillow>=10.0.0
+tqdm>=4.66.0
+lap>=0.4.0
+
+# ByteTrack dependencies (встроен в ultralytics, но для точного контроля)
+# filterpy==1.4.5
+# scikit-image==0.21.0
